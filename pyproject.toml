@@ -1,0 +1,17 @@
+[project]
+name = "atlas-enterprise-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "90ram", email = "90ramamca@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+atlas-enterprise-ai = "atlas_enterprise_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
